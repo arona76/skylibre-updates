@@ -1,7 +1,7 @@
 {
- "versionCode": 158,
- "versionName": "1.58",
+ "versionCode": 159,
+ "versionName": "1.59",
  "apk": "https://raw.githubusercontent.com/arona76/skylibre-updates/main/SkyLibre.apk",
- "sha256": "c61fd2e3bb21b10e85188905fe6649e2fcd76d00f217d6e355a84d33b889566a",
- "notes": "La manette cherche le drone : l'accueil le dit ; avec toute la 1.57 (anneaux en course, atterrissage chronométré, pilotage de secours, promeneurs, saison 3)"
+ "sha256": "c64e40f145e2c49f9978d6a2982121c36c840ccc73544f6385470a23d9b3ee23",
+ "notes": ""
 }
