@@ -1,7 +1,7 @@
 {
- "versionCode": 163,
- "versionName": "1.63",
+ "versionCode": 164,
+ "versionName": "1.64",
  "apk": "https://raw.githubusercontent.com/arona76/skylibre-updates/main/SkyLibre.apk",
- "sha256": "11f5cc228db77f86dc48c85ab2294a719f433f7b0db7c03763a91b1658f1c102",
- "notes": "Connexion plus simple, simulateur plus rapide sur les vieux téléphones, 9e prise de Gurson"
+ "sha256": "c868aa54e0d090e3208b69e8734358cfc34555cfd02de02160c6a36b94d0e8ac",
+ "notes": "1.64 : le Parrot Disco (version d'essai, mode avion, simulateur, plans de vol), classement des châteaux, connexion mieux expliquée, corrections"
 }
